@@ -11,12 +11,12 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@fastify/compress": "^9.3.0",
-    "@fastify/helmet": "^13.2.0",
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/compress": "^9.3.1",
+    "@fastify/helmet": "^13.2.1",
+    "@fastify/rate-limit": "^11.3.0",
     "@fastify/static": "^10.1.8",
     "@votobr/shared": "*",
     "fastify": "^5.12.8",
-    "lru-cache": "^11.5.3"
+    "lru-cache": "^11.5.4"
   }
 }
